@@ -1,8 +1,8 @@
 name = "brixio-warp-api"
 main = "worker/src/index.js"
 compatibility_date = "2024-01-01"
+workers_dev = true
 
-[env.production]
 kv_namespaces = [
   { binding = "WARP_CACHE", id = "10b767e686b2455eb8a42263f7980ea6" }
 ]
