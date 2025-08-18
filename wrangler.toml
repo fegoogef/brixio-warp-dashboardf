@@ -1,14 +1,14 @@
 name = "brixio-warp-api"
-main = "src/index.js"
+main = "worker/src/index.js"
 compatibility_date = "2024-01-01"
 
 [env.production]
 kv_namespaces = [
-  { binding = "WARP_CACHE", id = "YOUR_KV_NAMESPACE_ID" }
+  { binding = "WARP_CACHE", id = "10b767e686b2455eb8a42263f7980ea6" }
 ]
 
 # These will be set as secrets
 # [env.production.vars]
 # ACCOUNT_ID = "your_account_id"
 # API_TOKEN = "your_api_token"
-# ALLOWED_ORIGIN = "https://warp.brixio.com"
+# ALLOWED_ORIGIN = "https://warp.brixio.tech"
